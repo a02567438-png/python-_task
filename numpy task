@@ -1,0 +1,11 @@
+import numpy as n
+#1d array value(1-10)
+arr=n.arange(1,11)
+##print("sum:",n.sum(arr))
+print("max:",n.max(arr))
+print("min:",n.min(arr))
+print("Add 5:",arr+5)
+print("Multiple by 2:",arr*2)
+print("sum of even num:",
+n.sum(arr[arr%2==0]))
+print("reversed array:",arr[::-1])
